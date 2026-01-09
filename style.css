@@ -1,0 +1,17 @@
+body {
+  width: 220px;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 10px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+.info {
+  font-size: 12px;
+  opacity: 0.8;
+}
